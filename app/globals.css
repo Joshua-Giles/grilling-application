@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  height: 100%;
+  background: #0a0a0a;
+  color: #fafafa;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overscroll-behavior-y: contain;
+}
+
+.light {
+  color-scheme: light;
+}
+.light body {
+  background: #fafafa;
+  color: #0a0a0a;
+}
+
+/* ---- Light mode overrides for shared component classes ---- */
+.light .card {
+  background-color: #ffffff;
+  border-color: #e5e5e5;
+  color: #0a0a0a;
+}
+.light .btn-secondary {
+  background-color: #e5e5e5;
+  color: #0a0a0a;
+  border-color: #d4d4d4;
+}
+.light .btn-secondary:hover {
+  background-color: #d4d4d4;
+}
+.light .input {
+  background-color: #ffffff;
+  color: #0a0a0a;
+  border-color: #e5e5e5;
+}
+.light .input::placeholder {
+  color: #737373;
+}
+.light .chip {
+  background-color: #e5e5e5;
+  color: #0a0a0a;
+  border-color: #d4d4d4;
+}
+/* chip-active must win over .light .chip override so the active filter
+   stays clearly highlighted in light mode. */
+.light .chip-active {
+  background-color: #f97316 !important; /* ember-500 */
+  color: #0a0a0a !important;
+  border-color: #f97316 !important;
+}
+
+/* ---- Light mode overrides for raw Tailwind utilities used in JSX ---- */
+.light .bg-coal-900,
+.light .bg-coal-900\/95 {
+  background-color: rgba(250, 250, 250, 0.95) !important;
+}
+.light .bg-coal-800 {
+  background-color: #ffffff !important;
+}
+.light .bg-coal-700 {
+  background-color: #e5e5e5 !important;
+}
+.light .bg-coal-600 {
+  background-color: #d4d4d4 !important;
+}
+.light .hover\:bg-coal-600:hover {
+  background-color: #d4d4d4 !important;
+}
+.light .border-coal-700 {
+  border-color: #e5e5e5 !important;
+}
+.light .border-coal-600 {
+  border-color: #d4d4d4 !important;
+}
+/* Bottom nav and other neutral surfaces use text-coal-500 for muted text — keep that.
+   But hover:text-white should flip to dark in light mode. */
+.light .hover\:text-white:hover {
+  color: #0a0a0a !important;
+}
+/* Inactive star in journal form */
+.light .text-coal-600 {
+  color: #a3a3a3 !important;
+}
+
+/* Sun mode = max contrast for outdoor sun readability.
+   Default (dark base): pure black background, pure white text. */
+.sun-mode body {
+  background: #000;
+  color: #fff;
+}
+.sun-mode .card {
+  background: #000 !important;
+  border-color: #fff !important;
+  color: #fff !important;
+}
+.sun-mode .btn-primary {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+/* Sun mode + light mode: invert to pure white background, pure black text
+   for max contrast under direct sun on a light theme. */
+.light.sun-mode body,
+.sun-mode.light body {
+  background: #fff !important;
+  color: #000 !important;
+}
+.light.sun-mode .card,
+.sun-mode.light .card {
+  background: #fff !important;
+  border-color: #000 !important;
+  color: #000 !important;
+}
+.light.sun-mode .btn-primary,
+.sun-mode.light .btn-primary {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl bg-coal-800 border border-coal-700 p-4;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold text-base min-h-[48px] transition active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-ember-500 text-coal-900 hover:bg-ember-400;
+  }
+  .btn-secondary {
+    @apply btn bg-coal-700 text-white hover:bg-coal-600 border border-coal-600;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-500;
+  }
+  .input {
+    @apply w-full rounded-xl bg-coal-800 border border-coal-700 px-4 py-3 text-base text-white placeholder:text-coal-500 focus:outline-none focus:border-ember-500;
+  }
+  .label {
+    @apply block text-sm font-medium text-coal-500 mb-1;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium bg-coal-700 text-white border border-coal-600;
+  }
+  .chip-active {
+    @apply chip bg-ember-500 text-coal-900 border-ember-500;
+  }
+}

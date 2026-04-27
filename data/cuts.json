@@ -1,0 +1,453 @@
+[
+  {
+    "id": "ribeye-steak",
+    "category": "beef",
+    "name": "Ribeye Steak",
+    "description": "Well-marbled, tender, full-flavored. Best cooked hot and fast over direct heat.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Rare", "tempF": 125 },
+      { "label": "Medium Rare", "tempF": 135 },
+      { "label": "Medium", "tempF": 145 },
+      { "label": "Medium Well", "tempF": 150 },
+      { "label": "Well", "tempF": 160 }
+    ],
+    "thicknessOptions": [
+      { "label": "1\"", "inches": 1, "perSideMinutes": 4 },
+      { "label": "1.5\"", "inches": 1.5, "perSideMinutes": 5 },
+      { "label": "2\"", "inches": 2, "perSideMinutes": 6 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Build a two-zone fire; sear over coals, finish over indirect.",
+      "gas": "Preheat to high (500°F+); sear, then drop to medium to finish.",
+      "pellet": "Reverse-sear: 225°F until 110°F internal, then sear hot."
+    },
+    "restMinutes": 5,
+    "tips": [
+      "Pat dry and salt 40 minutes ahead — or right before grilling.",
+      "Don't move it during the sear; flip once for best crust.",
+      "Pull 5°F below target — carryover finishes the cook."
+    ]
+  },
+  {
+    "id": "new-york-strip",
+    "category": "beef",
+    "name": "New York Strip",
+    "description": "Lean, beefy, with a firm bite. Great for high-heat direct grilling.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Rare", "tempF": 125 },
+      { "label": "Medium Rare", "tempF": 135 },
+      { "label": "Medium", "tempF": 145 },
+      { "label": "Medium Well", "tempF": 150 }
+    ],
+    "thicknessOptions": [
+      { "label": "1\"", "inches": 1, "perSideMinutes": 4 },
+      { "label": "1.25\"", "inches": 1.25, "perSideMinutes": 5 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Direct over hot coals; rotate 45° halfway for cross-hatch marks.",
+      "gas": "High heat, lid closed between flips."
+    },
+    "restMinutes": 5,
+    "tips": ["Salt heavily — strips can take it.", "Trim excess fat cap to reduce flare-ups."]
+  },
+  {
+    "id": "filet-mignon",
+    "category": "beef",
+    "name": "Filet Mignon",
+    "description": "The most tender cut. Mild flavor — bacon-wrap or compound butter recommended.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Rare", "tempF": 125 },
+      { "label": "Medium Rare", "tempF": 135 },
+      { "label": "Medium", "tempF": 145 }
+    ],
+    "thicknessOptions": [
+      { "label": "1.5\"", "inches": 1.5, "perSideMinutes": 5 },
+      { "label": "2\"", "inches": 2, "perSideMinutes": 6 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Sear over coals 2 min/side, finish indirect to temp.",
+      "gas": "Sear high, then medium-low to finish."
+    },
+    "restMinutes": 5,
+    "tips": ["Don't overcook — past medium ruins texture.", "A pat of compound butter at rest is magic."]
+  },
+  {
+    "id": "flank-steak",
+    "category": "beef",
+    "name": "Flank Steak",
+    "description": "Lean, fibrous cut. Marinate, sear hot, slice thin against the grain.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Medium Rare", "tempF": 130 },
+      { "label": "Medium", "tempF": 140 }
+    ],
+    "thicknessOptions": [{ "label": "~1\"", "inches": 1, "perSideMinutes": 4 }],
+    "grillTypeNotes": { "charcoal": "Hot direct.", "gas": "High heat." },
+    "restMinutes": 8,
+    "tips": ["Marinate 2-12 hours.", "Slice against the grain or it'll be chewy."]
+  },
+  {
+    "id": "skirt-steak",
+    "category": "beef",
+    "name": "Skirt Steak",
+    "description": "Intensely beefy, thin and fast-cooking. Classic for fajitas.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Medium Rare", "tempF": 130 },
+      { "label": "Medium", "tempF": 140 }
+    ],
+    "thicknessOptions": [{ "label": "thin", "inches": 0.5, "perSideMinutes": 2.5 }],
+    "grillTypeNotes": { "charcoal": "Screaming hot, fast flip.", "gas": "Max heat." },
+    "restMinutes": 5,
+    "tips": ["Cooks in minutes — don't walk away.", "Slice thin across the grain."]
+  },
+  {
+    "id": "burger-patty",
+    "category": "beef",
+    "name": "Burger Patty (80/20)",
+    "description": "Classic ground beef burger. Aim for medium to keep juicy.",
+    "usdaSafeTempF": 160,
+    "donenessLevels": [
+      { "label": "Medium", "tempF": 145 },
+      { "label": "Medium Well", "tempF": 155 },
+      { "label": "Well (USDA)", "tempF": 160 }
+    ],
+    "thicknessOptions": [
+      { "label": "1/2\"", "inches": 0.5, "perSideMinutes": 3 },
+      { "label": "3/4\"", "inches": 0.75, "perSideMinutes": 4 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Direct over hot coals; flip once.",
+      "gas": "Medium-high; close lid between flips."
+    },
+    "restMinutes": 2,
+    "tips": [
+      "Press a thumbprint divot in the center to prevent doming.",
+      "Salt only when patties hit the grate — earlier dries them out.",
+      "Add cheese in the last 60 seconds with the lid closed."
+    ]
+  },
+  {
+    "id": "brisket",
+    "category": "beef",
+    "name": "Brisket (smoked)",
+    "description": "Low-and-slow tough cut that becomes melt-in-mouth at ~203°F internal.",
+    "usdaSafeTempF": 203,
+    "thicknessOptions": [{ "label": "whole packer", "inches": 4, "perSideMinutes": 360 }],
+    "grillTypeNotes": {
+      "charcoal": "225°F indirect with chunks of oak/post-oak; spritz hourly.",
+      "pellet": "225°F until 165°F internal, wrap in butcher paper, push to 203°F."
+    },
+    "restMinutes": 60,
+    "tips": [
+      "Plan for 1-1.5 hrs per pound.",
+      "Probe should slide in like warm butter — temp is a guide, feel is truth.",
+      "Rest in a cooler for at least an hour."
+    ]
+  },
+  {
+    "id": "pork-chop",
+    "category": "pork",
+    "name": "Pork Chop (bone-in)",
+    "description": "Modern pork is safe at 145°F — keep it juicy, not gray.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Medium (USDA)", "tempF": 145 },
+      { "label": "Medium Well", "tempF": 155 }
+    ],
+    "thicknessOptions": [
+      { "label": "1\"", "inches": 1, "perSideMinutes": 5 },
+      { "label": "1.5\"", "inches": 1.5, "perSideMinutes": 6 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Two-zone: sear hot, finish indirect.",
+      "gas": "Medium-high to start, drop to medium."
+    },
+    "restMinutes": 5,
+    "tips": ["Brine 30-60 min in salt water for extra juiciness.", "Pull at 140°F — carryover does the rest."]
+  },
+  {
+    "id": "pork-tenderloin",
+    "category": "pork",
+    "name": "Pork Tenderloin",
+    "description": "Lean, fast-cooking. Sear all sides then finish indirect.",
+    "usdaSafeTempF": 145,
+    "thicknessOptions": [{ "label": "whole (~1lb)", "inches": 2, "perSideMinutes": 4 }],
+    "grillTypeNotes": {
+      "charcoal": "Sear over coals, roll every 4 min, finish indirect to 140°F.",
+      "gas": "Medium-high direct, rotate quarters."
+    },
+    "restMinutes": 8,
+    "tips": ["Easy to overcook — use a probe.", "Pairs beautifully with a fruit-based glaze in the final minutes."]
+  },
+  {
+    "id": "baby-back-ribs",
+    "category": "pork",
+    "name": "Baby Back Ribs",
+    "description": "Classic low-and-slow rack. 3-2-1 method or fall-off-tender at ~203°F.",
+    "usdaSafeTempF": 203,
+    "thicknessOptions": [{ "label": "full rack", "inches": 1.5, "perSideMinutes": 180 }],
+    "grillTypeNotes": {
+      "charcoal": "225°F indirect; apple/cherry wood; 3 hrs naked, 2 hrs wrapped, 1 hr saucing.",
+      "pellet": "225°F throughout; spritz with apple juice every 45 min."
+    },
+    "restMinutes": 15,
+    "tips": ["Remove the membrane on the bone side.", "Probe between bones — should slide in with no resistance."]
+  },
+  {
+    "id": "pork-sausage",
+    "category": "pork",
+    "name": "Sausage Links",
+    "description": "Bratwurst, Italian, kielbasa — keep them whole, don't pierce.",
+    "usdaSafeTempF": 160,
+    "thicknessOptions": [{ "label": "standard", "inches": 1, "perSideMinutes": 4 }],
+    "grillTypeNotes": {
+      "charcoal": "Two-zone: indirect to 150°F internal, then sear for color.",
+      "gas": "Medium heat, roll a quarter-turn every 2 min."
+    },
+    "restMinutes": 3,
+    "tips": ["Never pierce the casing — you'll lose juices.", "Beer-poach brats first if you want extra insurance."]
+  },
+  {
+    "id": "pork-shoulder",
+    "category": "pork",
+    "name": "Pork Shoulder (pulled pork)",
+    "description": "Smoke low-and-slow until probe-tender at ~203°F. Shreds beautifully.",
+    "usdaSafeTempF": 203,
+    "thicknessOptions": [{ "label": "8-10 lb", "inches": 5, "perSideMinutes": 600 }],
+    "grillTypeNotes": {
+      "charcoal": "225°F with hickory or apple; spritz every hour after the 3 hr mark.",
+      "pellet": "225°F until 165°F, wrap in foil with a splash of apple juice, push to 203°F."
+    },
+    "restMinutes": 45,
+    "tips": ["Plan ~1.5 hrs per pound.", "Rest in a cooler wrapped in towels."]
+  },
+  {
+    "id": "chicken-breast",
+    "category": "poultry",
+    "name": "Chicken Breast (boneless)",
+    "description": "Easy to dry out. Pound to even thickness and don't overshoot 165°F.",
+    "usdaSafeTempF": 165,
+    "thicknessOptions": [
+      { "label": "1/2\" pounded", "inches": 0.5, "perSideMinutes": 4 },
+      { "label": "3/4\"", "inches": 0.75, "perSideMinutes": 6 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Two-zone: sear, finish indirect.",
+      "gas": "Medium-high; close lid between flips."
+    },
+    "restMinutes": 5,
+    "tips": ["Brine 30 min in salt water.", "Pull at 160°F — carryover gets you to 165°F."]
+  },
+  {
+    "id": "chicken-thigh-bonein",
+    "category": "poultry",
+    "name": "Chicken Thigh (bone-in)",
+    "description": "Forgiving, juicy, full-flavored. Crisp the skin over direct heat.",
+    "usdaSafeTempF": 175,
+    "thicknessOptions": [{ "label": "standard", "inches": 1.5, "perSideMinutes": 8 }],
+    "grillTypeNotes": {
+      "charcoal": "Indirect skin-up to 165°F, then flip skin-down over coals to crisp.",
+      "gas": "Medium indirect, finish skin-down on direct."
+    },
+    "restMinutes": 5,
+    "tips": ["Thighs love higher temps — push to 175-185°F for tender results.", "Dry the skin and salt ahead for crispness."]
+  },
+  {
+    "id": "chicken-wings",
+    "category": "poultry",
+    "name": "Chicken Wings",
+    "description": "Indirect first for render, then direct to crisp. Toss in sauce off-grill.",
+    "usdaSafeTempF": 175,
+    "thicknessOptions": [{ "label": "drum/flat", "inches": 1, "perSideMinutes": 12 }],
+    "grillTypeNotes": {
+      "charcoal": "Indirect 350°F for 25 min, then direct to crisp.",
+      "gas": "Medium indirect, finish direct medium-high."
+    },
+    "restMinutes": 2,
+    "tips": ["Pat dry — moisture is the enemy of crisp skin.", "A dusting of baking powder + salt the day before crisps wonderfully."]
+  },
+  {
+    "id": "whole-chicken",
+    "category": "poultry",
+    "name": "Whole Chicken (spatchcocked)",
+    "description": "Removing the backbone halves cook time and gives even crispy skin.",
+    "usdaSafeTempF": 165,
+    "thicknessOptions": [{ "label": "3-4 lb", "inches": 2, "perSideMinutes": 30 }],
+    "grillTypeNotes": {
+      "charcoal": "375°F indirect, skin-up; ~45-60 min total.",
+      "pellet": "375°F throughout; finish hot for skin if needed."
+    },
+    "restMinutes": 10,
+    "tips": ["Dry-brine overnight for the crispiest skin.", "Probe the thickest part of the breast and the thigh."]
+  },
+  {
+    "id": "salmon-fillet",
+    "category": "seafood",
+    "name": "Salmon Fillet",
+    "description": "Skin-on holds together better. Don't move it until it releases naturally.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Medium Rare", "tempF": 120 },
+      { "label": "Medium", "tempF": 130 },
+      { "label": "Well (USDA)", "tempF": 145 }
+    ],
+    "thicknessOptions": [
+      { "label": "1\"", "inches": 1, "perSideMinutes": 4 },
+      { "label": "1.5\"", "inches": 1.5, "perSideMinutes": 5 }
+    ],
+    "grillTypeNotes": {
+      "charcoal": "Oil grates well. Skin-down direct, flip once.",
+      "gas": "Medium-high; cedar plank is also great."
+    },
+    "restMinutes": 2,
+    "tips": ["Oil the fish, not the grates.", "If it sticks, it isn't ready to flip — wait."]
+  },
+  {
+    "id": "shrimp",
+    "category": "seafood",
+    "name": "Shrimp (large, peeled)",
+    "description": "Cooks in minutes. Skewer or use a grill basket.",
+    "usdaSafeTempF": 145,
+    "thicknessOptions": [{ "label": "16/20 ct", "inches": 0.75, "perSideMinutes": 2 }],
+    "grillTypeNotes": { "charcoal": "Hot direct, skewer flat.", "gas": "High heat, watch closely." },
+    "restMinutes": 0,
+    "tips": ["Toss in oil + salt before grilling.", "Pull when they curl into a C — an O means overcooked."]
+  },
+  {
+    "id": "tuna-steak",
+    "category": "seafood",
+    "name": "Tuna Steak",
+    "description": "Best seared rare in the center. Treat it like a steak.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Rare", "tempF": 110 },
+      { "label": "Medium Rare", "tempF": 125 },
+      { "label": "Well (USDA)", "tempF": 145 }
+    ],
+    "thicknessOptions": [{ "label": "1\"", "inches": 1, "perSideMinutes": 1.5 }],
+    "grillTypeNotes": { "charcoal": "Screaming hot, very fast flip.", "gas": "Max heat." },
+    "restMinutes": 2,
+    "tips": ["Sushi-grade only if going rare.", "Sesame crust adds great texture."]
+  },
+  {
+    "id": "swordfish",
+    "category": "seafood",
+    "name": "Swordfish Steak",
+    "description": "Meaty, holds up to direct heat well. Don't overcook.",
+    "usdaSafeTempF": 145,
+    "thicknessOptions": [{ "label": "1\"", "inches": 1, "perSideMinutes": 4 }],
+    "grillTypeNotes": { "charcoal": "Direct medium-high.", "gas": "Medium-high, lid closed." },
+    "restMinutes": 3,
+    "tips": ["Brush with oil + lemon.", "Pull at 130°F for moist results."]
+  },
+  {
+    "id": "corn-on-cob",
+    "category": "veg",
+    "name": "Corn on the Cob",
+    "description": "Husk-on for steamed-sweet, husk-off for char.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "whole ear", "inches": 2, "perSideMinutes": 4 }],
+    "grillTypeNotes": {
+      "charcoal": "Husk-off direct medium-high; rotate every 2 min for even char.",
+      "gas": "Medium heat, 12-15 min total with rotations."
+    },
+    "restMinutes": 1,
+    "tips": ["Soak husk-on ears 15 min in water first.", "Finish with butter, lime, salt, chili powder."]
+  },
+  {
+    "id": "asparagus",
+    "category": "veg",
+    "name": "Asparagus",
+    "description": "Quick, crispy-tender. Snap off woody ends.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "standard", "inches": 0.5, "perSideMinutes": 3 }],
+    "grillTypeNotes": { "charcoal": "Direct medium.", "gas": "Medium-high, perpendicular to grates." },
+    "restMinutes": 0,
+    "tips": ["Toss in oil, salt, pepper, lemon zest.", "Roll across the grates instead of flipping."]
+  },
+  {
+    "id": "bell-peppers",
+    "category": "veg",
+    "name": "Bell Peppers",
+    "description": "Char and soften. Halve and seed, or quarter for fajitas.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "halved", "inches": 1, "perSideMinutes": 4 }],
+    "grillTypeNotes": { "charcoal": "Direct medium-high.", "gas": "Medium-high." },
+    "restMinutes": 0,
+    "tips": ["Char-skin can peel off for a smokier flavor.", "Drizzle with balsamic after grilling."]
+  },
+  {
+    "id": "portobello",
+    "category": "veg",
+    "name": "Portobello Mushroom",
+    "description": "Meaty texture; great burger substitute. Marinate gill-side up.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "whole cap", "inches": 1, "perSideMinutes": 5 }],
+    "grillTypeNotes": { "charcoal": "Medium direct, gill-up first.", "gas": "Medium." },
+    "restMinutes": 1,
+    "tips": ["Marinate in balsamic + olive oil + garlic.", "Don't wash with water — wipe with a damp towel."]
+  },
+  {
+    "id": "zucchini",
+    "category": "veg",
+    "name": "Zucchini",
+    "description": "Slice lengthwise for easy flipping. Quick and forgiving.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "1/2\" planks", "inches": 0.5, "perSideMinutes": 3 }],
+    "grillTypeNotes": { "charcoal": "Direct medium.", "gas": "Medium-high." },
+    "restMinutes": 0,
+    "tips": ["Salt 10 min ahead and pat dry to avoid sog.", "Finish with parmesan + lemon."]
+  },
+  {
+    "id": "pineapple",
+    "category": "veg",
+    "name": "Pineapple Rings",
+    "description": "Caramelizes beautifully. Great with pork or as dessert.",
+    "usdaSafeTempF": 0,
+    "thicknessOptions": [{ "label": "1/2\" rings", "inches": 0.5, "perSideMinutes": 3 }],
+    "grillTypeNotes": { "charcoal": "Direct medium-high.", "gas": "Medium-high; oil the grates." },
+    "restMinutes": 0,
+    "tips": ["Sprinkle brown sugar before grilling for extra caramelization."]
+  },
+  {
+    "id": "lamb-chops",
+    "category": "beef",
+    "name": "Lamb Chops",
+    "description": "Rich and gamey. Best at medium-rare for tender bite.",
+    "usdaSafeTempF": 145,
+    "donenessLevels": [
+      { "label": "Medium Rare", "tempF": 130 },
+      { "label": "Medium", "tempF": 140 }
+    ],
+    "thicknessOptions": [{ "label": "1\"", "inches": 1, "perSideMinutes": 3 }],
+    "grillTypeNotes": { "charcoal": "Hot direct.", "gas": "High heat." },
+    "restMinutes": 5,
+    "tips": ["Rosemary, garlic, lemon — the classic combo.", "Watch flare-ups from the fat cap."]
+  },
+  {
+    "id": "hot-dogs",
+    "category": "pork",
+    "name": "Hot Dogs",
+    "description": "Already cooked — just heating and getting char.",
+    "usdaSafeTempF": 140,
+    "thicknessOptions": [{ "label": "standard", "inches": 0.75, "perSideMinutes": 2 }],
+    "grillTypeNotes": { "charcoal": "Medium direct.", "gas": "Medium." },
+    "restMinutes": 0,
+    "tips": ["Score them shallow on a diagonal for more surface area."]
+  },
+  {
+    "id": "veggie-burger",
+    "category": "veg",
+    "name": "Veggie / Plant Burger",
+    "description": "Beyond/Impossible-style. Cook like a beef patty but oil the grates.",
+    "usdaSafeTempF": 165,
+    "thicknessOptions": [{ "label": "1/2\"", "inches": 0.5, "perSideMinutes": 3 }],
+    "grillTypeNotes": { "charcoal": "Medium-high; oil grates well.", "gas": "Medium-high." },
+    "restMinutes": 1,
+    "tips": ["These can stick — clean and oil the grates first.", "Don't press them — they dry out fast."]
+  }
+]
